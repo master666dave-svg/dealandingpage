@@ -1,0 +1,17 @@
+{
+  "name": "D&E Assistance — Engineering Excellence, First Time Right",
+  "short_name": "D&E Assistance",
+  "description": "Design & Engineering assistance that helps teams design with precision, reduce rework and deliver first time right.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#3366ff",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
